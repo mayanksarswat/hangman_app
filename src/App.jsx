@@ -6,7 +6,7 @@ const MAX_LIVES = 4;
 const ALPHABET = "abcdefghijklmnopqrstuvwxyz".split("");
 
 export default function App() {
-  const [word, setWord] = useState(() => "elephant");
+  const [word, setWord] = useState(() => randomWord());
   const [guessed, setGuessed] = useState([]);
 
   // Everything else is derived from the word and the guessed letters.
